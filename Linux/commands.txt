@@ -1,0 +1,68 @@
+==================================
+       LINUX COMMAND OUTPUTS
+==================================
+
+1. Present Working Directory
+/home/hariom/DeveloperPortfolio
+
+2. Current User
+hariom
+
+3. List Files
+total 28
+drwxr-xr-x 7 hariom hariom 4096 Dec 13 12:36 .
+drwxr-x--- 6 hariom hariom 4096 Dec 13 12:35 ..
+drwxr-xr-x 2 hariom hariom 4096 Dec 13 12:35 API
+drwxr-xr-x 2 hariom hariom 4096 Dec 13 12:41 Linux
+drwxr-xr-x 2 hariom hariom 4096 Dec 13 12:35 Portfolio
+-rw-r--r-- 1 hariom hariom    0 Dec 13 12:36 README.md
+drwxr-xr-x 2 hariom hariom 4096 Dec 13 12:35 Screenshots
+drwxr-xr-x 2 hariom hariom 4096 Dec 13 12:35 ShellScripts
+
+4. Display Date
+Sun Dec 13 12:41:57 UTC 2026
+
+5. Display Calendar
+
+6. Display Disk Usage
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         475G  273G  203G  58% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.8G  954G   1% /
+none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  540K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           381M   12K  381M   1% /run/user/1000
+C:\             475G  273G  203G  58% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+7. Display Memory Usage
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       528Mi       3.1Gi       4.1Mi       231Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+8. Display System Information
+Linux LAPTOP-VOVMLHLK 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+9. Display Directory Structure
+/home/hariom/DeveloperPortfolio
+├── API
+├── Linux
+│   ├── commands.txt
+│   └── system_info.txt
+├── Portfolio
+├── README.md
+├── Screenshots
+└── ShellScripts
+
+6 directories, 3 files

@@ -1,0 +1,12 @@
+/home/hariom/DeveloperPortfolio
+├── API
+├── Linux
+│   ├── commands.txt
+│   ├── directory_structure.txt
+│   └── system_info.txt
+├── Portfolio
+├── README.md
+├── Screenshots
+└── ShellScripts
+
+6 directories, 4 files
